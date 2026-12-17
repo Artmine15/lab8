@@ -2,6 +2,7 @@
 #include <stdlib.h>
 
 int main() {
+    printf("Seleznev Artyom, Variant 22\n");
     int n = 0;
     do {
         printf("Enter variant (1-5): ");
