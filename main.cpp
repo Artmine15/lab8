@@ -11,6 +11,10 @@ int main() {
     switch(n) {
         case 1:
             printf("First variant\n");
+            break;
+        case 2:
+            printf("Second variant\n");
+            break;
     }
 
     return 0;
