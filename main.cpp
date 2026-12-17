@@ -15,6 +15,9 @@ int main() {
         case 2:
             printf("Second variant\n");
             break;
+        case 3:
+            printf("Third variant\n");
+            break;
     }
 
     return 0;
