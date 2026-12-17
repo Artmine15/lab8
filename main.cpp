@@ -8,6 +8,7 @@ int main() {
         scanf("%d", &n);
     } while(n <= 0 || n > 5 );
 
+    printf("Exp-a\n");
     switch(n) {
         case 1:
             printf("First variant\n");
